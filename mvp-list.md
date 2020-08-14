@@ -3,7 +3,7 @@
 
 Noodlework Overflow, a Stack Overflow clone, is an open community for developers. We help you share your knowledge with your peers, or get answers to your coding questions. 
  
-## 1. Hosting on Heroku (2 days)
+## 1. Hosting on Heroku (.5 days)
 
 ## 2. New account creation, login, and guest/demo login (2 days)
 
